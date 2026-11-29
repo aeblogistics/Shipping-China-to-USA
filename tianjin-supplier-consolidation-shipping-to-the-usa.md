@@ -1,5 +1,5 @@
 ---
-title: "Tianjin Supplier Consolidation Shipping to the USA | AEB"
+title: "Tianjin Supplier Consolidation Shipping to the USA"
 date: "2026-11-29"
 author: AEB Logistics
 categories: []
