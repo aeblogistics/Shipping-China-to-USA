@@ -196,75 +196,13 @@ The best route depends on your factory location, delivery region, and tolerance 
 
     
 
-Provider type
-
-  
-
-Best for
-
-  
-
-Watch for
-
-    
-
-SMB-focused forwarder (AEB Logistics)
-
-  
-
-Hands-on support, one contact
-
-  
-
-Confirm quote scope
-
-    
-
-Digital forwarder (Flexport)
-
-  
-
-Online booking, visibility
-
-  
-
-Delivery scope
-
-    
-
-Large global forwarder (DHL, K+N, DSV)
-
-  
-
-Recurring volume
-
-  
-
-Minimums for small accounts
-
-    
-
-Carrier-linked (Maersk, OOCL Logistics)
-
-  
-
-Capacity access
-
-  
-
-Carrier vs. forwarder service
-
-    
-
-Asia-based (Sinotrans, Dimerco, Kerry)
-
-  
-
-Origin-side coverage
-
-  
-
-US delivery handoff
+| Provider type | Best for | Watch for |
+| :--- | :--- | :--- |
+| SMB-focused forwarder (AEB Logistics) | Hands-on support, one contact | Confirm quote scope |
+| Digital forwarder (Flexport) | Online booking, visibility | Delivery scope |
+| Large global forwarder (DHL, K+N, DSV) | Recurring volume | Minimums for small accounts |
+| Carrier-linked (Maersk, OOCL Logistics) | Capacity access | Carrier vs. forwarder service |
+| Asia-based (Sinotrans, Dimerco, Kerry) | Origin-side coverage | US delivery handoff |
 
      
 
