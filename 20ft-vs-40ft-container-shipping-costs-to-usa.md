@@ -8,7 +8,7 @@ slug: "20ft-vs-40ft-container-shipping-costs-to-usa"
 featured_image: "https://aeblogistics.com/wp-content/uploads/2026/12/20ft-vs.-40ft-Container-Shipping-Costs-to-USA.jpg"
 ---
 
-\[vc\_row\]\[vc\_column\]\[vc\_single\_image image=”74692″ add\_caption=”yes” img\_size=”full” alignment=”center”\]\[vc\_column\_text\]
+
 
 A 40ft container usually lowers your cost per unit when your cargo fills most of its roughly 67 m³ capacity. A 20ft container suits dense, heavy goods and smaller orders. **AEB Logistics helps SMB importers across the USA compare both sizes based on total landed cost. We quote them side by side, so you can see the full door-to-door number before booking.**
 
@@ -28,111 +28,16 @@ The table below shows how to build a like-for-like comparison. These figures are
 
     
 
-Cost line
-
-  
-
-20ft container
-
-  
-
-40ft container
-
-    
-
-Origin charges (pickup, export customs, loading)
-
-  
-
-Quoted per container
-
-  
-
-Quoted per container
-
-    
-
-Ocean freight
-
-  
-
-Quoted per container
-
-  
-
-Quoted per container
-
-    
-
-Customs brokerage
-
-  
-
-Usually around USD 125, depending on the number of commodities
-
-  
-
-Same
-
-    
-
-Customs bond
-
-  
-
-Annual bond or AEB bond case by case
-
-  
-
-Same
-
-    
-
-Duties and taxes
-
-  
-
-Based on HTS code and cargo value
-
-  
-
-Based on HTS code and cargo value
-
-    
-
-Destination port charges
-
-  
-
-Quoted per container
-
-  
-
-Quoted per container
-
-    
-
-Final delivery
-
-  
-
-Drayage and trucking
-
-  
-
-Drayage and trucking
-
-    
-
-Conditional accessorials
-
-  
-
-Liftgate USD 100, residential fees
-
-  
-
-Liftgate USD 100, residential fees
+| Cost line | 20ft container | 40ft container |
+| :--- | :--- | :--- |
+| Origin charges (pickup, export customs, loading) | Quoted per container | Quoted per container |
+| Ocean freight | Quoted per container | Quoted per container |
+| Customs brokerage | Usually around USD 125, depending on the number of commodities | Same |
+| Customs bond | Annual bond or AEB bond case by case | Same |
+| Duties and taxes | Based on HTS code and cargo value | Based on HTS code and cargo value |
+| Destination port charges | Quoted per container | Quoted per container |
+| Final delivery | Drayage and trucking | Drayage and trucking |
+| Conditional accessorials | Liftgate USD 100, residential fees | Liftgate USD 100, residential fees |
 
      
 
@@ -182,51 +87,11 @@ Check the weight as well as the volume. An overloaded container can bring fines 
 
     
 
-Factor
-
-  
-
-20ft
-
-  
-
-40ft / 40ft HC
-
-    
-
-Approximate volume
-
-  
-
-33 m³
-
-  
-
-67 m³
-
-    
-
-Approximate pallets
-
-  
-
-10 to 11
-
-  
-
-22 to 24
-
-    
-
-Best for
-
-  
-
-Dense, heavy cargo
-
-  
-
-Bulky, high-volume cargo
+| Factor | 20ft | 40ft / 40ft HC |
+| :--- | :--- | :--- |
+| Approximate volume | 33 m³ | 67 m³ |
+| Approximate pallets | 10 to 11 | 22 to 24 |
+| Best for | Dense, heavy cargo | Bulky, high-volume cargo |
 
      
 
@@ -332,4 +197,3 @@ Plan for about 30 to 40 days door to door by ocean. Customs processing, port con
 
 Prices can change if the weights, dimensions, HS codes, or Incoterms are incorrect, or if you miss the cargo-ready date. Demurrage, detention, liftgate, and residential fees may also apply. Send accurate details and check the quote’s expiry date to avoid surprises.
 
-\[/vc\_column\_text\]\[/vc\_column\]\[/vc\_row\]
