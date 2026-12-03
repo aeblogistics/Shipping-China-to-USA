@@ -39,67 +39,15 @@ Sort every charge into one of the categories below, then check what your supplie
 
     
 
-Category
-
-  
-
-Typical charges
-
-    
-
-Product cost
-
-  
-
-Unit price times quantity, plus tooling or packing if billed separately
-
-    
-
-Origin charges
-
-  
-
-Factory pickup, export clearance, documentation, terminal handling in China
-
-    
-
-International freight
-
-  
-
-Container rate, fuel and peak season surcharges
-
-    
-
-Cargo insurance
-
-  
-
-Premium on insured cargo value
-
-    
-
-Duties and customs fees
-
-  
-
-Import duty, additional tariffs, MPF, HMF
-
-    
-
-Destination charges
-
-  
-
-Terminal handling, delivery order, customs entry, brokerage
-
-    
-
-Final delivery
-
-  
-
-Drayage, transload, trucking, appointments, accessorials
+| Category | Typical charges |
+| :--- | :--- |
+| Product cost | Unit price times quantity, plus tooling or packing if billed separately |
+| Origin charges | Factory pickup, export clearance, documentation, terminal handling in China |
+| International freight | Container rate, fuel and peak season surcharges |
+| Cargo insurance | Premium on insured cargo value |
+| Duties and customs fees | Import duty, additional tariffs, MPF, HMF |
+| Destination charges | Terminal handling, delivery order, customs entry, brokerage |
+| Final delivery | Drayage, transload, trucking, appointments, accessorials |
 
      
 
@@ -213,75 +161,16 @@ This hypothetical example is for illustration only. The figures are placeholders
 
     
 
-Line
-
-  
-
-Treatment
-
-    
-
-Product cost (FOB)
-
-  
-
-5,000 units × USD 6.00 = USD 30,000
-
-    
-
-Origin charges
-
-  
-
-Included in FOB price; add nothing
-
-    
-
-Ocean freight, destination, drayage, final delivery
-
-  
-
-One door-to-door forwarder line; enter once
-
-    
-
-Cargo insurance
-
-  
-
-Separate line only if the quote excludes it
-
-    
-
-Duty
-
-  
-
-Customs value × rate verified for the HTS code
-
-    
-
-MPF and HMF
-
-  
-
-Calculated on customs value
-
-    
-
-Brokerage, bond, ISF
-
-  
-
-Separate lines
-
-    
-
-Contingency
-
-  
-
-Reserve for demurrage, detention, exams
+| Line | Treatment |
+| :--- | :--- |
+| Product cost (FOB) | 5,000 units × USD 6.00 = USD 30,000 |
+| Origin charges | Included in FOB price; add nothing |
+| Ocean freight, destination, drayage, final delivery | One door-to-door forwarder line; enter once |
+| Cargo insurance | Separate line only if the quote excludes it |
+| Duty | Customs value × rate verified for the HTS code |
+| MPF and HMF | Calculated on customs value |
+| Brokerage, bond, ISF | Separate lines |
+| Contingency | Reserve for demurrage, detention, exams |
 
      
 
