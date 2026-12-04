@@ -83,51 +83,13 @@ Published ranges vary by carrier and season, so use these as planning brackets a
 
     
 
-Lane
-
-  
-
-Typical port-to-port
-
-    
-
-China to Los Angeles / Long Beach
-
-  
-
-14 to 17 days
-
-    
-
-China to Seattle / Tacoma
-
-  
-
-13 to 16 days
-
-    
-
-China to New York / New Jersey
-
-  
-
-28 to 32 days
-
-    
-
-China to Savannah
-
-  
-
-28 to 33 days
-
-    
-
-China to Houston
-
-  
-
-30 to 36 days
+| Lane | Typical port-to-port |
+| :--- | :--- |
+| China to Los Angeles / Long Beach | 14 to 17 days |
+| China to Seattle / Tacoma | 13 to 16 days |
+| China to New York / New Jersey | 28 to 32 days |
+| China to Savannah | 28 to 33 days |
+| China to Houston | 30 to 36 days |
 
      
 
@@ -175,84 +137,12 @@ Check whether each quote includes origin charges, terminal handling, destination
 
     
 
-Term
-
-  
-
-Who handles origin pickup and export
-
-  
-
-Who pays ocean freight
-
-  
-
-Who clears US customs and pays duties
-
-    
-
-EXW
-
-  
-
-Buyer
-
-  
-
-Buyer
-
-  
-
-Buyer
-
-    
-
-FOB
-
-  
-
-Seller to the vessel
-
-  
-
-Buyer
-
-  
-
-Buyer
-
-    
-
-CIF
-
-  
-
-Seller to the vessel
-
-  
-
-Seller to destination port
-
-  
-
-Buyer
-
-    
-
-DDP
-
-  
-
-Seller or arranged provider
-
-  
-
-Seller
-
-  
-
-Seller or arranged provider
-
+| Term | Who handles origin pickup and export | Who pays ocean freight | Who clears US customs and pays duties |
+| :--- | :--- | :--- | :--- |
+| EXW | Buyer | Buyer | Buyer |
+| FOB | Seller to the vessel | Buyer | Buyer |
+| CIF | Seller to the vessel | Seller to destination port | Buyer |
+| DDP | Seller or arranged provider | Seller | Seller or arranged provider |
      
 
 EXW leaves you with the most work, including factory pickup and export clearance. FOB is common when the supplier handles things reliably at the port.
