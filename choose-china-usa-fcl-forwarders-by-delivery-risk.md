@@ -191,52 +191,13 @@ A weighted scorecard turns these checks into scores you can compare across provi
 
     
 
-Factor
-
-  
-
-Example weight
-
-    
-
-Cargo-ready-to-delivery timeline clarity
-
-  
-
-25%
-
-    
-
-Itemized quote and contingent-fee terms
-
-  
-
-20%
-
-    
-
-Customs and ISF responsibility clarity
-
-  
-
-20%
-
-    
-
-Communication and escalation plan
-
-  
-
-20%
-
-    
-
-Credential and partner verification
-
-  
-
-15%
-
+| Factor | Example weight |
+| :--- | :--- |
+| Cargo-ready-to-delivery timeline clarity | 25% |
+| Itemized quote and contingent-fee terms | 20% |
+| Customs and ISF responsibility clarity | 20% |
+| Communication and escalation plan | 20% |
+| Credential and partner verification | 15% |
      
 
 Adjust the weights to match your risks. An Amazon seller might give appointment handling more weight.
