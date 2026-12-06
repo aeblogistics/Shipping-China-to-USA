@@ -119,67 +119,11 @@ No. Selecting DDP shipping means the seller pays [shipping fees, import duties, 
 
     
 
-Service
-
-  
-
-Starts at
-
-  
-
-Ends at
-
-  
-
-Duties
-
-    
-
-Port-to-door
-
-  
-
-U.S. port
-
-  
-
-Your address
-
-  
-
-Confirm in quote
-
-    
-
-Door-to-door
-
-  
-
-China factory
-
-  
-
-Your address
-
-  
-
-Often billed separately
-
-    
-
-DDP
-
-  
-
-Seller’s side
-
-  
-
-Your address
-
-  
-
-Included
+| Service | Starts at | Ends at | Duties |
+| :--- | :--- | :--- | :--- |
+| Port-to-door | U.S. port | Your address | Confirm in quote |
+| Door-to-door | China factory | Your address | Often billed separately |
+| DDP | Seller’s side | Your address | Included |
 
      
 
