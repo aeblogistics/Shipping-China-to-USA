@@ -1,5 +1,5 @@
 ---
-title: "China to USA Container Shipping Quote | AEB Logistics"
+title: "China to USA Container Shipping Quote"
 date: "2026-12-25"
 author: AEB Logistics
 categories: []
