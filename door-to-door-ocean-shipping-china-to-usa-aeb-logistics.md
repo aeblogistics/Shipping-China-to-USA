@@ -1,5 +1,5 @@
 ---
-title: "Door to Door Ocean Shipping China to USA | AEB Logistics"
+title: "Door to Door Ocean Shipping China to USA"
 date: "2026-12-26"
 author: AEB Logistics
 categories: []
