@@ -24,7 +24,14 @@ We price end-to-end shipping shipment by shipment in a free quote, based on your
 
 A door-to-door freight quote should spell out every stage it covers. We can provide an itemized breakdown if you ask.
 
-    Cost line What it covers   Origin Factory pickup and export handling in China   International freight Express, air, LCL, or FCL transport   Customs Brokerage and bond arrangements   Import charges Duties, taxes, and applicable tariffs   Destination Port or airport handling and final delivery   Extras Insurance, warehousing, liftgate, or residential service    
+| Cost line | What it covers |
+|---|---|
+| Origin | Factory pickup and export handling in China |
+| International freight | Express, air, LCL, or FCL transport |
+| Customs | Brokerage and bond arrangements |
+| Import charges | Duties, taxes, and applicable tariffs |
+| Destination | Port or airport handling and final delivery |
+| Extras | Insurance, warehousing, liftgate, or residential service |
 
 Compare [door-to-door shipping rates](https://aeblogistics.com/door-to-door-shipping-rates-china-to-usa/) only when they cover the same stages and delivery address.
 
@@ -77,7 +84,11 @@ Express courier is the fastest general option for samples and urgent small carto
 
 ### China to USA Transit Times and Delivery Planning
 
-    Service General transit estimate   Express courier About 3–5 days   Standard air freight About 8–10 days   Ocean freight, door to door About 30–40 days    
+| Service | General transit estimate |
+|---|---|
+| Express courier | About 3–5 days |
+| Standard air freight | About 8–10 days |
+| Ocean freight, door to door | About 30–40 days |
 
 Routing, customs, port congestion, weather, carrier schedules, and seasonal demand can all affect these times. When comparing [shipping cost against transit time](https://aeblogistics.com/china-to-usa-shipping-cost-and-time/), allow for production days and leave a buffer before your stock runs out.
 
