@@ -1,5 +1,5 @@
 ---
-title: "Transparent DDP and DAP Shipping China to USA | AEB Logistics"
+title: "Transparent DDP and DAP Shipping China to USA"
 date: "2026-12-31"
 author: AEB Logistics
 categories: []
